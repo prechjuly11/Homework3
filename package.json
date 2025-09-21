@@ -1,0 +1,16 @@
+{
+  "name": "hw_js_2_student",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "1_library.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.0.5"
+  }
+}
